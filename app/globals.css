@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  background-color: #0a0f1c !important;
+  color: #ffffff !important;
+}
+
+/* Memastikan teks di dalam <pre> juga terlihat */
+pre {
+  color: #00f3ff !important;
+  background: rgba(0, 0, 0, 0.5) !important;
+  padding: 10px;
+  border-radius: 8px;
+}
